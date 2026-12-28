@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 376" width="1200" height="376" role="img" aria-label="Avio window anatomy blueprint">
+  <rect x="0.5" y="0.5" width="1199" height="375" rx="16" fill="#FBFCFE" stroke="#DEDFE2" stroke-width="1"/>
+  <text x="32" y="36" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#2F6AA8">SHARED WINDOW ANATOMY · AVIOWINDOWSCAFFOLD</text>
+  <text x="1168" y="36" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#616368">4 lp grid · 1 dpx AvioHairline · Figtree</text>
+  <line x1="32" y1="50" x2="1168" y2="50" stroke="#E5E6E9" stroke-width="1"/>
+
+  <rect x="52" y="74" width="760" height="274" rx="16" fill="#FFFFFF" stroke="#DEDFE2" stroke-width="1.2"/>
+  <path d="M68,74 H264 V348 H68 A16,16 0 0 1 52,332 V90 A16,16 0 0 1 68,74 Z" fill="#F4F6F8"/>
+  <line x1="264" y1="74" x2="264" y2="348" stroke="#E5E6E9" stroke-width="1"/>
+  <rect x="68" y="90" width="144" height="28" rx="8" fill="#FFFFFF" stroke="#DEDFE2" stroke-width="1"/>
+  <text x="80" y="108" font-family="'Figtree', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#616368">Search</text>
+  <rect x="220" y="90" width="28" height="28" rx="8" fill="#FFFFFF" stroke="#DEDFE2" stroke-width="1"/>
+  <text x="234" y="109" text-anchor="middle" font-family="'Figtree', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#3F4247">+</text>
+  <rect x="64" y="132" width="188" height="32" rx="8" fill="#EAF3FC" stroke="#BBD6F2" stroke-width="1"/>
+  <text x="80" y="152" font-family="'Figtree', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A0D13">Overview</text>
+  <text x="80" y="186" font-family="'Figtree', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#3F4247">Library</text>
+  <text x="80" y="216" font-family="'Figtree', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#3F4247">Activity</text>
+  <text x="158" y="330" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#2F6AA8">AvioSidebar · 232 lp</text>
+
+  <line x1="264" y1="126" x2="812" y2="126" stroke="#E5E6E9" stroke-width="1"/>
+  <text x="288" y="105" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#616368">AvioToolbar (controls row)</text>
+  <rect x="706" y="88" width="90" height="26" rx="13" fill="#EAF3FC" stroke="#BBD6F2" stroke-width="1" stroke-dasharray="3 3"/>
+  <circle cx="728" cy="101" r="5" fill="#DEDFE2"/>
+  <circle cx="751" cy="101" r="5" fill="#DEDFE2"/>
+  <circle cx="774" cy="101" r="5" fill="#DEDFE2"/>
+
+  <text x="288" y="164" font-family="'Figtree', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#0A0D13">AvioPaneHeader</text>
+  <text x="288" y="186" font-family="'Figtree', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#3F4247">24 lp gutter · Figtree type roles · zero Material chrome</text>
+  <rect x="288" y="206" width="496" height="72" rx="12" fill="#F4F6F8" stroke="#DEDFE2" stroke-width="1"/>
+  <text x="306" y="232" font-family="'Figtree', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0A0D13">AvioListGroup / AvioListRow</text>
+  <text x="306" y="254" font-family="'Figtree', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#3F4247">Row actions appear on the row; destructive acts arm inline or offer undo.</text>
+
+  <rect x="444" y="298" width="184" height="32" rx="16" fill="#FFFFFF" stroke="#DEDFE2" stroke-width="1"/>
+  <text x="536" y="318" text-anchor="middle" font-family="'Figtree', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#0A0D13">AvioUndoOffer · Ctrl+Z</text>
+
+  <rect x="842" y="74" width="326" height="78" rx="12" fill="#EAF3FC" stroke="#BBD6F2" stroke-width="1"/>
+  <text x="860" y="102" font-family="'Figtree', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="650" fill="#0A0D13">Window Controls Inset</text>
+  <text x="860" y="124" font-family="'Figtree', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#3F4247">Compositor owns top-right controls.</text>
+  <text x="860" y="143" font-family="'Figtree', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#3F4247">App reserves space; never places actions there.</text>
+  <rect x="842" y="166" width="326" height="82" rx="12" fill="#FFFFFF" stroke="#DEDFE2" stroke-width="1"/>
+  <text x="860" y="194" font-family="'Figtree', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="650" fill="#0A0D13">Declared Actions</text>
+  <text x="860" y="216" font-family="'Figtree', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#3F4247">Declare AvioActions once in AvioActionHost.</text>
+  <text x="860" y="235" font-family="'Figtree', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#3F4247">SDK places them on the row, menu, or toolbar.</text>
+  <rect x="842" y="262" width="326" height="86" rx="12" fill="#FFFFFF" stroke="#DEDFE2" stroke-width="1"/>
+  <text x="860" y="290" font-family="'Figtree', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="650" fill="#0A0D13">Enforced by Tests</text>
+  <text x="860" y="312" font-family="'Figtree', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#3F4247">design_rules_test.dart blocks raw Colors,</text>
+  <text x="860" y="331" font-family="'Figtree', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#3F4247">TextStyle, Material icons, and modal dialogs.</text>
+</svg>
