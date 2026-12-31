@@ -1,7 +1,8 @@
 Replace this file with the SPDX license text appropriate for your app
-before the first public release.
+before its first public release.
 
-Suggested: GPL-3.0-or-later (matches the avio compositor) or MIT for
-permissive apps. The avio-sdk is GPL-compatible.
+Suggested: Apache-2.0 (matches avio-sdk), MIT, or GPL-3.0-or-later.
+Avio OS core is source-available under BUSL-1.1 (converting to Apache-2.0
+after 3 years), and avio-sdk is Apache-2.0 (GPL-3.0 compatible).
 
-If unsure, ship as `All Rights Reserved` until you decide.
+If unsure, keep `All Rights Reserved` until you decide.
